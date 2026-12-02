@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**pablo-llano/pablo-llano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Pablo Llano 👋
 
-Here are some ideas to get you started:
+🎓 Computer Engineering student at the University of Salamanca (USAL).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Software Development and building practical projects.
+
+## Currently learning
+
+- Java
+- C
+- SQL
+- Object-Oriented Programming
+- Database Design
+
+## About me
+
+I'm currently studying Computer Engineering and developing my programming skills through university projects and personal work.
+
+I'm interested in learning new technologies, improving my problem-solving skills and gaining practical experience in software development.
+
